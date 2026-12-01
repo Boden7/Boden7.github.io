@@ -1,0 +1,358 @@
+state_fips,state,census_region,enrollment_year,birth_year,births_18_years_prior,civilian_population_age_18,first_time_undergraduates,recent_graduate_entrants,recent_graduate_count_incomplete,ipeds_reporting
+01,Alabama,South,2018,2000,63299,63763,40955,32355,False,required
+02,Alaska,West,2018,2000,9974,8816,5501,3278,False,required
+04,Arizona,West,2018,2000,85273,97675,52558,35430,False,required
+05,Arkansas,South,2018,2000,37783,39582,24806,20106,False,required
+06,California,West,2018,2000,531959,523169,401011,286516,False,required
+08,Colorado,West,2018,2000,65438,73260,47556,34440,False,required
+09,Connecticut,Northeast,2018,2000,43026,51387,38391,31655,False,required
+10,Delaware,South,2018,2000,11051,12896,9041,6993,False,required
+11,District of Columbia,South,2018,2000,7666,9013,3822,2728,False,required
+12,Florida,South,2018,2000,204125,245900,170757,121104,False,required
+13,Georgia,South,2018,2000,132644,142712,92561,71044,False,required
+15,Hawaii,West,2018,2000,17551,15043,10564,8448,False,required
+16,Idaho,West,2018,2000,20366,24393,12654,9277,False,required
+17,Illinois,Midwest,2018,2000,185036,162951,115765,90829,False,required
+18,Indiana,Midwest,2018,2000,87699,89721,54959,46388,False,required
+19,Iowa,Midwest,2018,2000,38266,42810,26953,23333,False,required
+20,Kansas,Midwest,2018,2000,39666,39845,26840,22323,False,required
+21,Kentucky,South,2018,2000,56029,58056,37206,29980,False,required
+22,Louisiana,South,2018,2000,67898,59649,41805,31620,False,required
+23,Maine,Northeast,2018,2000,13603,16403,10714,8633,False,required
+24,Maryland,South,2018,2000,74316,79846,53239,41343,False,required
+25,Massachusetts,Northeast,2018,2000,81614,99517,66439,54914,False,required
+26,Michigan,Midwest,2018,2000,136171,135970,84925,67801,False,required
+27,Minnesota,Midwest,2018,2000,67604,71122,49813,42455,False,required
+28,Mississippi,South,2018,2000,44075,41225,28557,23802,False,required
+29,Missouri,Midwest,2018,2000,76463,75441,50175,41113,False,required
+30,Montana,West,2018,2000,10957,12342,7190,5287,False,required
+31,Nebraska,Midwest,2018,2000,24646,25832,17040,15161,False,required
+32,Nevada,West,2018,2000,30829,35165,21344,14881,False,required
+33,New Hampshire,Northeast,2018,2000,14609,17610,11450,9460,False,required
+34,New Jersey,Northeast,2018,2000,115632,111768,98399,77437,False,required
+35,New Mexico,West,2018,2000,27223,27976,17032,12793,False,required
+36,New York,Northeast,2018,2000,258737,250878,187441,150790,False,required
+37,North Carolina,South,2018,2000,120311,141765,86037,68516,False,required
+38,North Dakota,Midwest,2018,2000,7676,9293,5871,4776,False,required
+39,Ohio,Midwest,2018,2000,155472,153902,100568,78679,False,required
+40,Oklahoma,South,2018,2000,49782,51271,35120,25285,False,required
+41,Oregon,West,2018,2000,45804,50358,29123,20590,False,required
+42,Pennsylvania,Northeast,2018,2000,146281,170046,109381,86803,False,required
+44,Rhode Island,Northeast,2018,2000,12505,16114,9626,7768,False,required
+45,South Carolina,South,2018,2000,56114,62675,41259,32538,False,required
+46,South Dakota,Midwest,2018,2000,10345,11206,7090,5950,False,required
+47,Tennessee,South,2018,2000,79611,85219,61701,48278,False,required
+48,Texas,South,2018,2000,363414,401166,269190,203518,False,required
+49,Utah,West,2018,2000,47353,49075,29706,19786,False,required
+50,Vermont,Northeast,2018,2000,6500,9435,4549,3710,False,required
+51,Virginia,South,2018,2000,98938,110594,75208,62482,False,required
+53,Washington,West,2018,2000,81036,89329,51797,37865,False,required
+54,West Virginia,South,2018,2000,20865,21788,13014,9840,False,required
+55,Wisconsin,Midwest,2018,2000,69326,76279,47859,38473,False,required
+56,Wyoming,West,2018,2000,6253,7146,4150,3319,False,required
+01,Alabama,South,2019,2001,60454,62938,31134,25804,False,optional
+02,Alaska,West,2019,2001,10003,8518,3299,2448,False,optional
+04,Arizona,West,2019,2001,85597,97724,44415,32458,False,optional
+05,Arkansas,South,2019,2001,37010,38933,17159,14645,False,optional
+06,California,West,2019,2001,527759,515261,336193,257414,False,optional
+08,Colorado,West,2019,2001,67007,73317,39080,30670,False,optional
+09,Connecticut,Northeast,2019,2001,42648,50236,31876,27101,False,optional
+10,Delaware,South,2019,2001,10749,12574,2454,2067,False,optional
+11,District of Columbia,South,2019,2001,7625,8994,2312,1772,False,optional
+12,Florida,South,2019,2001,205793,242122,123762,101376,False,optional
+13,Georgia,South,2019,2001,133526,142235,76605,60047,False,optional
+15,Hawaii,West,2019,2001,17072,14975,8723,6920,False,optional
+16,Idaho,West,2019,2001,20688,24523,9821,7383,False,optional
+17,Illinois,Midwest,2019,2001,184064,159721,98497,77742,False,optional
+18,Indiana,Midwest,2019,2001,86459,88846,34621,31426,False,optional
+19,Iowa,Midwest,2019,2001,37619,41858,17005,14574,False,optional
+20,Kansas,Midwest,2019,2001,38869,39133,17452,15065,False,optional
+21,Kentucky,South,2019,2001,54658,57033,31728,26580,False,optional
+22,Louisiana,South,2019,2001,65352,58016,24617,21357,False,optional
+23,Maine,Northeast,2019,2001,13759,16050,8199,6522,False,optional
+24,Maryland,South,2019,2001,73218,78759,28704,25223,False,optional
+25,Massachusetts,Northeast,2019,2001,81077,97803,47611,40841,False,optional
+26,Michigan,Midwest,2019,2001,133427,132973,54622,44372,False,optional
+27,Minnesota,Midwest,2019,2001,67562,70682,22111,20513,False,optional
+28,Mississippi,South,2019,2001,42282,39907,15793,13898,False,optional
+29,Missouri,Midwest,2019,2001,75464,74065,39976,34324,False,optional
+30,Montana,West,2019,2001,10970,12463,4120,3108,False,optional
+31,Nebraska,Midwest,2019,2001,24820,25694,15485,13914,False,optional
+32,Nevada,West,2019,2001,31382,35313,17492,13833,False,optional
+33,New Hampshire,Northeast,2019,2001,14656,17322,6849,5850,False,optional
+34,New Jersey,Northeast,2019,2001,115795,109285,77627,63269,False,optional
+35,New Mexico,West,2019,2001,27128,27661,14688,12076,False,optional
+36,New York,Northeast,2019,2001,254026,245015,111897,96993,False,optional
+37,North Carolina,South,2019,2001,118185,141570,57840,49729,False,optional
+38,North Dakota,Midwest,2019,2001,7629,9096,2917,2421,False,optional
+39,Ohio,Midwest,2019,2001,151570,151641,70924,60126,False,optional
+40,Oklahoma,South,2019,2001,50118,50739,22954,17947,False,optional
+41,Oregon,West,2019,2001,45322,49389,20545,15276,False,optional
+42,Pennsylvania,Northeast,2019,2001,143495,166573,75125,62676,False,optional
+44,Rhode Island,Northeast,2019,2001,12713,15844,5262,4693,False,optional
+45,South Carolina,South,2019,2001,55756,61666,33000,27417,False,optional
+46,South Dakota,Midwest,2019,2001,10483,10907,3494,2944,False,optional
+47,Tennessee,South,2019,2001,78340,83746,43306,36939,False,optional
+48,Texas,South,2019,2001,365410,401311,181041,155105,False,optional
+49,Utah,West,2019,2001,47959,49459,19687,13957,False,optional
+50,Vermont,Northeast,2019,2001,6366,9212,3192,2630,False,optional
+51,Virginia,South,2019,2001,98884,109389,64075,53148,False,optional
+53,Washington,West,2019,2001,79570,88735,36263,23107,False,optional
+54,West Virginia,South,2019,2001,20428,21161,8464,7345,False,optional
+55,Wisconsin,Midwest,2019,2001,69072,75165,36920,30577,False,optional
+56,Wyoming,West,2019,2001,6115,6944,2654,2248,False,optional
+01,Alabama,South,2020,2002,58967,65288,35934,29184,False,required
+02,Alaska,West,2020,2002,9938,8394,4198,2673,False,required
+04,Arizona,West,2020,2002,87837,94261,45915,33242,False,required
+05,Arkansas,South,2020,2002,37437,38732,22714,18645,False,required
+06,California,West,2020,2002,529357,517174,351644,262426,False,required
+08,Colorado,West,2020,2002,68418,74836,44260,32274,False,required
+09,Connecticut,Northeast,2020,2002,42001,47487,35347,29023,False,required
+10,Delaware,South,2020,2002,11090,12961,8193,6198,False,required
+11,District of Columbia,South,2020,2002,7498,5847,3467,2487,False,required
+12,Florida,South,2020,2002,205579,243767,152681,112452,False,required
+13,Georgia,South,2020,2002,133300,143713,88033,69597,False,required
+15,Hawaii,West,2020,2002,17477,14019,9770,7659,False,required
+16,Idaho,West,2020,2002,20970,30460,12929,9495,False,required
+17,Illinois,Midwest,2020,2002,180622,162754,105292,84430,False,required
+18,Indiana,Midwest,2020,2002,85081,87623,50588,41809,False,required
+19,Iowa,Midwest,2020,2002,37559,42833,25511,22109,False,required
+20,Kansas,Midwest,2020,2002,39412,39788,24210,20541,False,required
+21,Kentucky,South,2020,2002,54233,56243,33692,27536,False,required
+22,Louisiana,South,2020,2002,64872,59089,38852,29509,False,required
+23,Maine,Northeast,2020,2002,13559,15805,9736,7634,False,required
+24,Maryland,South,2020,2002,73323,78187,50307,40307,False,required
+25,Massachusetts,Northeast,2020,2002,80645,94456,59597,50622,False,required
+26,Michigan,Midwest,2020,2002,129967,133015,76014,61435,False,required
+27,Minnesota,Midwest,2020,2002,68025,71103,46250,39575,False,required
+28,Mississippi,South,2020,2002,41518,39959,23859,19386,False,required
+29,Missouri,Midwest,2020,2002,75251,75096,44850,37618,False,required
+30,Montana,West,2020,2002,11049,12540,6583,5125,False,required
+31,Nebraska,Midwest,2020,2002,25383,26086,16859,14636,False,required
+32,Nevada,West,2020,2002,32571,35231,19680,14067,False,required
+33,New Hampshire,Northeast,2020,2002,14442,17585,10799,8824,False,required
+34,New Jersey,Northeast,2020,2002,114751,114082,88272,71911,False,required
+35,New Mexico,West,2020,2002,27753,27910,15492,12245,False,required
+36,New York,Northeast,2020,2002,251415,249033,168853,141030,False,required
+37,North Carolina,South,2020,2002,117335,137927,79236,64027,False,required
+38,North Dakota,Midwest,2020,2002,7757,9677,5741,4623,False,required
+39,Ohio,Midwest,2020,2002,148720,149942,89681,72636,False,required
+40,Oklahoma,South,2020,2002,50387,51982,34979,24979,False,required
+41,Oregon,West,2020,2002,45192,49185,26381,19144,False,required
+42,Pennsylvania,Northeast,2020,2002,142850,167073,96638,78411,False,required
+44,Rhode Island,Northeast,2020,2002,12894,16663,9354,7798,False,required
+45,South Carolina,South,2020,2002,54570,64350,37171,29797,False,required
+46,South Dakota,Midwest,2020,2002,10698,10922,6682,5592,False,required
+47,Tennessee,South,2020,2002,77482,84947,53637,44390,False,required
+48,Texas,South,2020,2002,372450,404820,245377,191455,False,required
+49,Utah,West,2020,2002,49182,52277,31186,20044,False,required
+50,Vermont,Northeast,2020,2002,6387,9092,3831,3076,False,required
+51,Virginia,South,2020,2002,99672,111629,71542,58937,False,required
+53,Washington,West,2020,2002,79028,89183,48613,34038,False,required
+54,West Virginia,South,2020,2002,20712,21796,12137,9596,False,required
+55,Wisconsin,Midwest,2020,2002,68560,76435,44983,34775,False,required
+56,Wyoming,West,2020,2002,6550,7046,4197,3098,False,required
+01,Alabama,South,2021,2003,59552,66616,30745,25242,False,optional
+02,Alaska,West,2021,2003,10086,8426,3151,2180,False,optional
+04,Arizona,West,2021,2003,90967,92854,40355,30311,False,optional
+05,Arkansas,South,2021,2003,37784,39551,14167,12223,False,optional
+06,California,West,2021,2003,540997,494532,302401,234542,False,optional
+08,Colorado,West,2021,2003,69339,74456,37773,28393,False,optional
+09,Connecticut,Northeast,2021,2003,42873,50092,28602,24068,False,optional
+10,Delaware,South,2021,2003,11329,13289,4287,3368,False,optional
+11,District of Columbia,South,2021,2003,7619,8628,2306,1791,False,optional
+12,Florida,South,2021,2003,212250,246315,112469,90052,False,optional
+13,Georgia,South,2021,2003,135979,143584,77799,63704,False,optional
+15,Hawaii,West,2021,2003,18100,14844,8436,6864,False,optional
+16,Idaho,West,2021,2003,21800,31583,10301,7855,False,optional
+17,Illinois,Midwest,2021,2003,182495,163096,90013,70664,False,optional
+18,Indiana,Midwest,2021,2003,86434,88869,42644,34211,False,optional
+19,Iowa,Midwest,2021,2003,38174,43614,15752,13579,False,optional
+20,Kansas,Midwest,2021,2003,39476,40594,17301,14872,False,optional
+21,Kentucky,South,2021,2003,55236,55984,29195,23763,False,optional
+22,Louisiana,South,2021,2003,65040,59074,28442,23777,False,optional
+23,Maine,Northeast,2021,2003,13855,16287,7492,5750,False,optional
+24,Maryland,South,2021,2003,74930,79002,35410,29101,False,optional
+25,Massachusetts,Northeast,2021,2003,80184,100599,42451,35982,False,optional
+26,Michigan,Midwest,2021,2003,131094,127646,48651,40576,False,optional
+27,Minnesota,Midwest,2021,2003,70050,73051,24018,21809,False,optional
+28,Mississippi,South,2021,2003,42380,40316,14093,12172,False,optional
+29,Missouri,Midwest,2021,2003,77045,76718,32407,27176,False,optional
+30,Montana,West,2021,2003,11422,12928,4452,3469,False,optional
+31,Nebraska,Midwest,2021,2003,25917,26414,13121,11458,False,optional
+32,Nevada,West,2021,2003,33647,35865,13589,9895,False,optional
+33,New Hampshire,Northeast,2021,2003,14393,16936,6626,5355,False,optional
+34,New Jersey,Northeast,2021,2003,116983,114708,74091,59253,False,optional
+35,New Mexico,West,2021,2003,27821,28292,12827,10153,False,optional
+36,New York,Northeast,2021,2003,253714,255404,103762,87073,False,optional
+37,North Carolina,South,2021,2003,118323,142658,59180,48282,False,optional
+38,North Dakota,Midwest,2021,2003,7972,10434,4315,3620,False,optional
+39,Ohio,Midwest,2021,2003,149679,146116,64592,53778,False,optional
+40,Oklahoma,South,2021,2003,50981,53015,22195,17030,False,optional
+41,Oregon,West,2021,2003,45953,49731,18308,13925,False,optional
+42,Pennsylvania,Northeast,2021,2003,145959,175335,71866,58707,False,optional
+44,Rhode Island,Northeast,2021,2003,13209,16720,4827,4188,False,optional
+45,South Carolina,South,2021,2003,55649,65384,28536,22604,False,optional
+46,South Dakota,Midwest,2021,2003,11027,11266,4011,3161,False,optional
+47,Tennessee,South,2021,2003,78890,84610,34249,28777,False,optional
+48,Texas,South,2021,2003,377476,414312,172219,137123,False,optional
+49,Utah,West,2021,2003,49860,53959,19947,13917,False,optional
+50,Vermont,Northeast,2021,2003,6589,9298,3243,2375,False,optional
+51,Virginia,South,2021,2003,101254,112870,59958,49282,False,optional
+53,Washington,West,2021,2003,80489,86224,38723,21225,False,optional
+54,West Virginia,South,2021,2003,20935,22000,8604,7112,False,optional
+55,Wisconsin,Midwest,2021,2003,70040,74119,35827,29171,False,optional
+56,Wyoming,West,2021,2003,6700,7325,3702,2664,False,optional
+01,Alabama,South,2022,2004,59510,67397,38615,30594,False,required
+02,Alaska,West,2022,2004,10338,8462,4063,2638,False,required
+04,Arizona,West,2022,2004,93663,98147,55058,37934,False,required
+05,Arkansas,South,2022,2004,38573,39838,22358,17877,False,required
+06,California,West,2022,2004,544843,524938,381346,273895,False,required
+08,Colorado,West,2022,2004,68503,76362,46753,33434,False,required
+09,Connecticut,Northeast,2022,2004,42095,50282,35539,28769,False,required
+10,Delaware,South,2022,2004,11369,13540,8524,5895,False,required
+11,District of Columbia,South,2022,2004,7933,8618,3778,2705,False,required
+12,Florida,South,2022,2004,218053,254372,163429,116192,False,required
+13,Georgia,South,2022,2004,138849,146709,87231,69335,False,required
+15,Hawaii,West,2022,2004,18281,14869,10064,7941,False,required
+16,Idaho,West,2022,2004,22532,32163,13694,10089,False,required
+17,Illinois,Midwest,2022,2004,180778,162480,112046,87971,False,required
+18,Indiana,Midwest,2022,2004,87142,89413,52544,40746,False,required
+19,Iowa,Midwest,2022,2004,38438,43846,26004,21906,False,required
+20,Kansas,Midwest,2022,2004,39669,40461,25119,20715,False,required
+21,Kentucky,South,2022,2004,55720,56528,35201,27065,False,required
+22,Louisiana,South,2022,2004,65369,58974,38568,28769,False,required
+23,Maine,Northeast,2022,2004,13944,16708,10724,7892,False,required
+24,Maryland,South,2022,2004,74628,79422,52129,41618,False,required
+25,Massachusetts,Northeast,2022,2004,78484,100475,60882,50889,False,required
+26,Michigan,Midwest,2022,2004,129776,131178,75848,58352,False,required
+27,Minnesota,Midwest,2022,2004,70624,73286,48208,40512,False,required
+28,Mississippi,South,2022,2004,42827,40500,23210,19707,False,required
+29,Missouri,Midwest,2022,2004,77765,77054,45535,37839,False,required
+30,Montana,West,2022,2004,11519,13100,6849,5180,False,required
+31,Nebraska,Midwest,2022,2004,26332,26734,17847,15786,False,required
+32,Nevada,West,2022,2004,35200,36253,21697,14977,False,required
+33,New Hampshire,Northeast,2022,2004,14565,17170,10118,8293,False,required
+34,New Jersey,Northeast,2022,2004,115253,115010,93857,74649,False,required
+35,New Mexico,West,2022,2004,28384,28248,16669,12543,False,required
+36,New York,Northeast,2022,2004,249947,253632,168201,138434,False,required
+37,North Carolina,South,2022,2004,119847,143571,79108,60657,False,required
+38,North Dakota,Midwest,2022,2004,8189,10767,5736,4677,False,required
+39,Ohio,Midwest,2022,2004,148954,149136,91387,72392,False,required
+40,Oklahoma,South,2022,2004,51306,53818,35761,23617,False,required
+41,Oregon,West,2022,2004,45678,51461,30111,20678,False,required
+42,Pennsylvania,Northeast,2022,2004,144748,174355,97902,71135,False,required
+44,Rhode Island,Northeast,2022,2004,12779,16469,9275,7770,False,required
+45,South Carolina,South,2022,2004,56590,67714,39921,30385,False,required
+46,South Dakota,Midwest,2022,2004,11338,11607,7067,5888,False,required
+47,Tennessee,South,2022,2004,79642,86383,53589,44031,False,required
+48,Texas,South,2022,2004,381293,420391,269019,207373,False,required
+49,Utah,West,2022,2004,50670,54987,30028,20445,False,required
+50,Vermont,Northeast,2022,2004,6599,9151,3886,3072,False,required
+51,Virginia,South,2022,2004,103933,112992,76049,61853,False,required
+53,Washington,West,2022,2004,81747,89781,57926,37134,False,required
+54,West Virginia,South,2022,2004,20880,21922,11646,9016,False,required
+55,Wisconsin,Midwest,2022,2004,70146,76385,45735,35433,False,required
+56,Wyoming,West,2022,2004,6807,7525,4329,3231,False,required
+01,Alabama,South,2023,2005,60453,67668,33273,27217,False,optional
+02,Alaska,West,2023,2005,10459,8468,3201,2290,False,optional
+04,Arizona,West,2023,2005,96199,99703,48699,,True,optional
+05,Arkansas,South,2023,2005,39208,40078,15624,13439,False,optional
+06,California,West,2023,2005,548882,529577,348198,254969,False,optional
+08,Colorado,West,2023,2005,68944,76211,36326,,True,optional
+09,Connecticut,Northeast,2023,2005,41718,50798,29931,25443,False,optional
+10,Delaware,South,2023,2005,11643,13530,3893,3012,False,optional
+11,District of Columbia,South,2023,2005,7971,8639,2453,,True,optional
+12,Florida,South,2023,2005,226240,261212,114861,,True,optional
+13,Georgia,South,2023,2005,142200,147060,82929,,True,optional
+15,Hawaii,West,2023,2005,17924,14820,8607,7128,False,optional
+16,Idaho,West,2023,2005,23062,32498,11485,8725,False,optional
+17,Illinois,Midwest,2023,2005,179020,160971,92506,74283,False,optional
+18,Indiana,Midwest,2023,2005,87193,88841,45512,,True,optional
+19,Iowa,Midwest,2023,2005,39311,44142,18542,15359,False,optional
+20,Kansas,Midwest,2023,2005,39888,40428,20535,17132,False,optional
+21,Kentucky,South,2023,2005,56444,56604,32038,25845,False,optional
+22,Louisiana,South,2023,2005,60937,58948,27270,,True,optional
+23,Maine,Northeast,2023,2005,14112,16759,8991,6986,False,optional
+24,Maryland,South,2023,2005,74980,79614,36576,,True,optional
+25,Massachusetts,Northeast,2023,2005,76865,99278,38718,33332,False,optional
+26,Michigan,Midwest,2023,2005,127706,130405,55126,,True,optional
+27,Minnesota,Midwest,2023,2005,70919,74073,23661,21813,False,optional
+28,Mississippi,South,2023,2005,42395,40623,13361,11786,False,optional
+29,Missouri,Midwest,2023,2005,78618,76450,35228,29656,False,optional
+30,Montana,West,2023,2005,11583,13100,4335,3426,False,optional
+31,Nebraska,Midwest,2023,2005,26145,27010,15315,13479,False,optional
+32,Nevada,West,2023,2005,37268,36643,19235,,True,optional
+33,New Hampshire,Northeast,2023,2005,14420,16849,6131,5383,False,optional
+34,New Jersey,Northeast,2023,2005,113776,115044,74879,,True,optional
+35,New Mexico,West,2023,2005,28835,28318,13805,10968,False,optional
+36,New York,Northeast,2023,2005,246351,252032,135993,113734,False,optional
+37,North Carolina,South,2023,2005,123096,146066,57678,,True,optional
+38,North Dakota,Midwest,2023,2005,8390,11066,4363,3391,False,optional
+39,Ohio,Midwest,2023,2005,148388,148420,67153,55898,False,optional
+40,Oklahoma,South,2023,2005,51801,53838,22911,17953,False,optional
+41,Oregon,West,2023,2005,45922,50302,24570,17155,False,optional
+42,Pennsylvania,Northeast,2023,2005,145383,174352,65967,,True,optional
+44,Rhode Island,Northeast,2023,2005,12697,16502,5131,4453,False,optional
+45,South Carolina,South,2023,2005,57711,68060,32482,26248,False,optional
+46,South Dakota,Midwest,2023,2005,11462,11677,3099,2717,False,optional
+47,Tennessee,South,2023,2005,81747,87137,42797,,True,optional
+48,Texas,South,2023,2005,385915,426078,199144,170522,False,optional
+49,Utah,West,2023,2005,51556,55628,19034,12870,False,optional
+50,Vermont,Northeast,2023,2005,6295,9079,2972,2359,False,optional
+51,Virginia,South,2023,2005,104555,111759,62893,,True,optional
+53,Washington,West,2023,2005,82703,90129,44648,28439,False,optional
+54,West Virginia,South,2023,2005,20836,21619,9234,7696,False,optional
+55,Wisconsin,Midwest,2023,2005,70984,76191,36891,30135,False,optional
+56,Wyoming,West,2023,2005,7239,7610,3612,2777,False,optional
+01,Alabama,South,2024,2006,63232,69338,40545,31580,False,required
+02,Alaska,West,2024,2006,10996,8527,4309,2872,False,required
+04,Arizona,West,2024,2006,102429,102481,60015,39264,False,required
+05,Arkansas,South,2024,2006,40961,40888,22827,17965,False,required
+06,California,West,2024,2006,562440,539774,435863,287464,False,required
+08,Colorado,West,2024,2006,70751,77064,49141,36316,False,required
+09,Connecticut,Northeast,2024,2006,41820,50844,35705,29049,False,required
+10,Delaware,South,2024,2006,11989,14036,9218,6519,False,required
+11,District of Columbia,South,2024,2006,8523,9105,4086,3022,False,required
+12,Florida,South,2024,2006,236802,270888,179440,123677,False,required
+13,Georgia,South,2024,2006,148633,151441,98594,75340,False,required
+15,Hawaii,West,2024,2006,18982,14792,10304,8316,False,required
+16,Idaho,West,2024,2006,24184,33021,15678,11470,False,required
+17,Illinois,Midwest,2024,2006,180572,164274,111583,87960,False,required
+18,Indiana,Midwest,2024,2006,88631,90114,56106,42784,False,required
+19,Iowa,Midwest,2024,2006,40607,45332,26992,22125,False,required
+20,Kansas,Midwest,2024,2006,40968,41515,26497,21246,False,required
+21,Kentucky,South,2024,2006,58250,57953,38958,28638,False,required
+22,Louisiana,South,2024,2006,63376,60471,41912,29990,False,required
+23,Maine,Northeast,2024,2006,14151,16848,11012,8316,False,required
+24,Maryland,South,2024,2006,77494,81359,54681,43128,False,required
+25,Massachusetts,Northeast,2024,2006,77676,100410,63407,49939,False,required
+26,Michigan,Midwest,2024,2006,127483,131461,82355,60324,False,required
+27,Minnesota,Midwest,2024,2006,73525,75170,53092,43655,False,required
+28,Mississippi,South,2024,2006,46056,41558,24495,19831,False,required
+29,Missouri,Midwest,2024,2006,81385,77932,46654,37189,False,required
+30,Montana,West,2024,2006,12508,13424,7320,5592,False,required
+31,Nebraska,Midwest,2024,2006,26727,27599,18223,15641,False,required
+32,Nevada,West,2024,2006,40027,38051,24023,16254,False,required
+33,New Hampshire,Northeast,2024,2006,14378,16951,10105,8352,False,required
+34,New Jersey,Northeast,2024,2006,115020,117264,95681,76039,False,required
+35,New Mexico,West,2024,2006,29936,28769,17764,13217,False,required
+36,New York,Northeast,2024,2006,250104,253439,170459,138959,False,required
+37,North Carolina,South,2024,2006,127859,149036,83445,65532,False,required
+38,North Dakota,Midwest,2024,2006,8621,11493,6156,4941,False,required
+39,Ohio,Midwest,2024,2006,150593,150473,95716,72397,False,required
+40,Oklahoma,South,2024,2006,54016,55142,35955,25348,False,required
+41,Oregon,West,2024,2006,48689,51585,30892,21250,False,required
+42,Pennsylvania,Northeast,2024,2006,149090,176097,100324,78657,False,required
+44,Rhode Island,Northeast,2024,2006,12372,16479,9215,7592,False,required
+45,South Carolina,South,2024,2006,62171,71113,42271,32573,False,required
+46,South Dakota,Midwest,2024,2006,11919,11943,7300,6068,False,required
+47,Tennessee,South,2024,2006,84355,89915,58243,46251,False,required
+48,Texas,South,2024,2006,399603,437411,294548,229437,False,required
+49,Utah,West,2024,2006,53504,57796,33179,21219,False,required
+50,Vermont,Northeast,2024,2006,6511,9067,3867,2976,False,required
+51,Virginia,South,2024,2006,107817,113695,76824,62693,False,required
+53,Washington,West,2024,2006,86876,92452,59491,38996,False,required
+54,West Virginia,South,2024,2006,20931,21910,12335,8809,False,required
+55,Wisconsin,Midwest,2024,2006,72340,77501,46526,34958,False,required
+56,Wyoming,West,2024,2006,7672,7807,4691,3430,False,required
